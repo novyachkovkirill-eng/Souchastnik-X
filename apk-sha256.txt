@@ -1,0 +1,1 @@
+1bac9cb8e5619d115a227acce07753d795ef3671b424c4f2d08ce88c93b53c50  app/build/outputs/apk/release/SouchastnikX_1.0.0-release.apk

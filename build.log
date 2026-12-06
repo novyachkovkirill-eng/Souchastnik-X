@@ -1,0 +1,166 @@
+Starting a Gradle Daemon (subsequent builds will be faster)
+Calculating task graph as no cached configuration is available for tasks: assembleRelease
+
+> Configure project :app
+WARNING: BuildType 'debug' is both debuggable and has 'isMinifyEnabled' set to true.
+All code optimizations and obfuscation are disabled for debuggable builds.
+Checking the license for package NDK (Side by side) 28.0.13004108 in /usr/local/lib/android/sdk/licenses
+License for package NDK (Side by side) 28.0.13004108 accepted.
+Preparing "Install NDK (Side by side) 28.0.13004108 v.28.0.13004108".
+"Install NDK (Side by side) 28.0.13004108 v.28.0.13004108" ready.
+Installing NDK (Side by side) 28.0.13004108 in /usr/local/lib/android/sdk/ndk/28.0.13004108
+"Install NDK (Side by side) 28.0.13004108 v.28.0.13004108" complete.
+"Install NDK (Side by side) 28.0.13004108 v.28.0.13004108" finished.
+
+> Task :legal:preBuild UP-TO-DATE
+> Task :app:generateReleaseAssets UP-TO-DATE
+> Task :app:preBuild UP-TO-DATE
+> Task :legal:generateReleaseAssets UP-TO-DATE
+> Task :legal:preDebugNoMinifyBuild UP-TO-DATE
+> Task :legal:preReleaseBuild UP-TO-DATE
+> Task :app:preRunTestsBuild UP-TO-DATE
+> Task :app:preReleaseBuild UP-TO-DATE
+> Task :legal:mergeReleaseJniLibFolders
+> Task :app:mergeReleaseJniLibFolders
+> Task :legal:generateReleaseResources
+> Task :legal:packageReleaseResources
+> Task :legal:processReleaseNavigationResources
+> Task :app:configureNdkBuildRelease[arm64-v8a]
+> Task :legal:parseReleaseLocalResources
+> Task :legal:generateReleaseRFile
+> Task :legal:javaPreCompileRelease
+> Task :app:checkReleaseDuplicateClasses
+
+> Task :legal:configureCMakeRelease[arm64-v8a]
+Checking the license for package CMake 3.22.1 in /usr/local/lib/android/sdk/licenses
+License for package CMake 3.22.1 accepted.
+Preparing "Install CMake 3.22.1 v.3.22.1".
+"Install CMake 3.22.1 v.3.22.1" ready.
+Installing CMake 3.22.1 in /usr/local/lib/android/sdk/cmake/3.22.1
+"Install CMake 3.22.1 v.3.22.1" complete.
+"Install CMake 3.22.1 v.3.22.1" finished.
+
+> Task :app:dataBindingMergeDependencyArtifactsRelease
+> Task :app:generateReleaseResources
+> Task :legal:compileReleaseAidl
+
+> Task :legal:configureCMakeRelease[arm64-v8a]
+C/C++: CMAKE_BUILD_TYPE=Release
+
+> Task :app:mergeReleaseResources
+> Task :app:packageReleaseResources
+> Task :app:processReleaseNavigationResources
+> Task :app:parseReleaseLocalResources
+> Task :app:dataBindingGenBaseClassesRelease
+> Task :app:generateReleaseBuildConfig
+> Task :app:generateReleaseRFile
+> Task :app:javaPreCompileRelease
+> Task :legal:prepareReleaseArtProfile
+> Task :app:mergeReleaseArtProfile
+> Task :legal:writeReleaseAarMetadata
+> Task :app:checkReleaseAarMetadata
+> Task :app:mapReleaseSourceSetPaths
+> Task :app:compileReleaseNavigationResources
+> Task :app:createReleaseCompatibleScreenManifests
+> Task :app:extractDeepLinksRelease
+> Task :legal:extractDeepLinksRelease
+> Task :legal:processReleaseManifest
+> Task :app:processReleaseMainManifest
+> Task :app:processReleaseManifest
+> Task :app:processReleaseManifestForPackage
+> Task :legal:mapReleaseSourceSetPaths
+> Task :legal:compileReleaseLibraryResources
+> Task :app:processReleaseResources
+> Task :app:extractProguardFiles
+> Task :app:mergeReleaseStartupProfile
+> Task :legal:mergeReleaseAssets
+> Task :app:mergeReleaseAssets
+> Task :app:buildNdkBuildRelease[arm64-v8a]
+> Task :legal:compileReleaseKotlin
+> Task :app:compressReleaseAssets
+> Task :legal:buildCMakeRelease[arm64-v8a]
+> Task :app:extractReleaseVersionControlInfo
+> Task :app:optimizeReleaseResources
+> Task :app:validateSigningRelease
+> Task :app:writeReleaseAppMetadata
+> Task :app:writeReleaseSigningConfigVersions
+> Task :legal:checkReleaseAarMetadata
+> Task :legal:extractDeepLinksForAarRelease
+> Task :legal:extractReleaseAnnotations
+> Task :legal:prepareLintJarForPublish
+> Task :legal:mergeReleaseResources
+> Task :legal:verifyReleaseResources
+> Task :legal:processReleaseJavaRes
+> Task :legal:mergeReleaseJavaResource
+> Task :legal:compileReleaseJavaWithJavac
+> Task :legal:mergeReleaseGeneratedProguardFiles
+> Task :legal:exportReleaseConsumerProguardFiles
+> Task :legal:bundleLibCompileToJarRelease
+> Task :legal:bundleLibRuntimeToJarRelease
+> Task :legal:mergeReleaseConsumerProguardFiles
+> Task :legal:syncReleaseLibJars
+> Task :app:compileReleaseKotlin
+w: file:///home/runner/work/Souchastnik-X/Souchastnik-X/app/src/main/java/helium314/keyboard/accessibility/AccessibilityUtils.kt:69:13 Condition is always 'true'.
+w: file:///home/runner/work/Souchastnik-X/Souchastnik-X/app/src/main/java/helium314/keyboard/accessibility/AccessibilityUtils.kt:69:29 'static field ACCESSIBILITY_SPEAK_PASSWORD: String' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/Souchastnik-X/Souchastnik-X/app/src/main/java/helium314/keyboard/accessibility/AccessibilityUtils.kt:71:37 'static field ACCESSIBILITY_SPEAK_PASSWORD: String' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/Souchastnik-X/Souchastnik-X/app/src/main/java/helium314/keyboard/accessibility/AccessibilityUtils.kt:157:46 'static field TYPE_ANNOUNCEMENT: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/Souchastnik-X/Souchastnik-X/app/src/main/java/helium314/keyboard/accessibility/KeyboardAccessibilityNodeProvider.kt:161:24 'static fun onInitializeAccessibilityNodeInfo(p0: View, p1: AccessibilityNodeInfoCompat): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/Souchastnik-X/Souchastnik-X/app/src/main/java/helium314/keyboard/accessibility/KeyboardAccessibilityNodeProvider.kt:193:14 'fun setBoundsInParent(p0: Rect!): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/Souchastnik-X/Souchastnik-X/app/src/main/java/helium314/keyboard/event/DeadKeyCombiner.kt:268:29 Unnecessary non-null assertion (!!) on a non-null receiver of type 'Event'.
+w: file:///home/runner/work/Souchastnik-X/Souchastnik-X/app/src/main/java/helium314/keyboard/keyboard/KeyboardSwitcher.kt:126:56 'fun enableHardwareAcceleration(): Boolean' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/Souchastnik-X/Souchastnik-X/app/src/main/java/helium314/keyboard/latin/ClipboardHistoryManager.kt:118:9 This is a delicate API and its use requires care. Make sure you fully read and understand documentation of the declaration that is marked as a delicate API.
+w: file:///home/runner/work/Souchastnik-X/Souchastnik-X/app/src/main/java/helium314/keyboard/latin/DictionaryFacilitatorImpl.kt:705:26 'constructor(p0: String!): Locale' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/Souchastnik-X/Souchastnik-X/app/src/main/java/helium314/keyboard/latin/common/LocaleUtils.kt:164:17 'constructor(p0: String!): Locale' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/Souchastnik-X/Souchastnik-X/app/src/main/java/helium314/keyboard/latin/common/LocaleUtils.kt:167:22 'constructor(p0: String!, p1: String!): Locale' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/Souchastnik-X/Souchastnik-X/app/src/main/java/helium314/keyboard/latin/common/LocaleUtils.kt:174:17 'constructor(p0: String!, p1: String!, p2: String!): Locale' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/Souchastnik-X/Souchastnik-X/app/src/main/java/helium314/keyboard/latin/dictionary/contacts/ContactsUtils.kt:172:35 'static field TIMES_CONTACTED: String' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/Souchastnik-X/Souchastnik-X/app/src/main/java/helium314/keyboard/latin/dictionary/contacts/ContactsUtils.kt:172:78 'static field LAST_TIME_CONTACTED: String' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/Souchastnik-X/Souchastnik-X/app/src/main/java/helium314/keyboard/latin/dictionary/history/UserHistoryDictUtils.kt:39:28 Unnecessary safe call on a non-null receiver of type 'SoftReference<UserHistoryDictionary>'.
+w: file:///home/runner/work/Souchastnik-X/Souchastnik-X/app/src/main/java/helium314/keyboard/latin/spellcheck/AndroidWordLevelSpellCheckerSession.kt:78:62 'val locale: String' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/Souchastnik-X/Souchastnik-X/app/src/main/java/helium314/keyboard/latin/spellcheck/AndroidWordLevelSpellCheckerSession.kt:84:65 'val locale: String' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/Souchastnik-X/Souchastnik-X/app/src/main/java/helium314/keyboard/latin/suggestions/SuggestionStripView.kt:293:13 This is a delicate API and its use requires care. Make sure you fully read and understand documentation of the declaration that is marked as a delicate API.
+w: file:///home/runner/work/Souchastnik-X/Souchastnik-X/app/src/main/java/helium314/keyboard/latin/utils/GestureDataGatheringSettings.kt:91:9 This is a delicate API and its use requires care. Make sure you fully read and understand documentation of the declaration that is marked as a delicate API.
+w: file:///home/runner/work/Souchastnik-X/Souchastnik-X/app/src/main/java/helium314/keyboard/latin/utils/ToolbarUtils.kt:47:5 This is a delicate API and its use requires care. Make sure you fully read and understand documentation of the declaration that is marked as a delicate API.
+
+> Task :app:processReleaseJavaRes
+> Task :app:mergeReleaseJavaResource
+
+> Task :app:compileReleaseJavaWithJavac
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: /home/runner/work/Souchastnik-X/Souchastnik-X/app/src/main/java/helium314/keyboard/keyboard/PointerTracker.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :app:mergeReleaseGeneratedProguardFiles
+> Task :app:expandReleaseArtProfileWildcards
+> Task :app:produceReleaseComposeMapping
+> Task :app:reportReleaseComposeMappingErrors
+> Task :app:minifyReleaseWithR8
+> Task :legal:mergeReleaseNativeLibs
+> Task :legal:stripReleaseDebugSymbols
+> Task :legal:copyReleaseJniLibsProjectAndLocalJars
+> Task :legal:copyReleaseJniLibsProjectOnly
+> Task :app:mergeReleaseNativeLibs
+> Task :app:stripReleaseDebugSymbols
+> Task :legal:bundleReleaseAar
+> Task :legal:assembleRelease
+> Task :app:extractReleaseNativeSymbolTables
+> Task :app:mergeReleaseNativeDebugMetadata
+> Task :app:mergeReleaseComposeMapping
+> Task :app:compileReleaseArtProfile
+> Task :app:packageRelease
+> Task :app:assembleRelease
+> Task :app:createReleaseApkListingFileRedirect
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796545383665.json
+
+[Incubating] Problems report is available at: file:///home/runner/work/Souchastnik-X/Souchastnik-X/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.7.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 5m 18s
+88 actionable tasks: 88 executed
+Configuration cache entry stored.
