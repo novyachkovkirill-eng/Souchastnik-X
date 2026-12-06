@@ -89,6 +89,10 @@ public final class AudioAndHapticFeedbackManager {
         if (hapticEvent != HapticEvent.KEY_PRESS) {
             return;
         }
+        // Souchastnik X: синтезированные звуки механических клавиатур
+        if (dev.souchastnik.x.rgb.MechanicalSounds.INSTANCE.play(code, mSettingsValues.mKeypressSoundVolume)) {
+            return;
+        }
         final int sound = switch (code) {
             case KeyCode.DELETE -> AudioManager.FX_KEYPRESS_DELETE;
             case Constants.CODE_ENTER -> AudioManager.FX_KEYPRESS_RETURN;

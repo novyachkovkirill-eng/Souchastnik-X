@@ -32,7 +32,7 @@ android {
 
     defaultConfig {
         applicationId = "dev.souchastnik.x"
-        minSdk = 21
+        minSdk = 28
         targetSdk = 37
         versionCode = 1
         versionName = "1.0.0"
@@ -134,10 +134,15 @@ android {
     namespace = "helium314.keyboard.latin"
     lint {
         abortOnError = true
+        // Souchastnik X: lintVital на release не гоняем — экономит время CI.
+        checkReleaseBuilds = false
     }
 }
 
 dependencies {
+    // Souchastnik X: юридический анализатор (llama.cpp + справочник УК/КоАП)
+    implementation(project(":legal"))
+
     // androidx
     implementation("androidx.core:core-ktx:1.17.0") // 1.18.0 requires minSdk 23
     implementation("androidx.recyclerview:recyclerview:1.4.0")

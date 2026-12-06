@@ -79,6 +79,17 @@ fun SettingsNavHost(
                 onClickLayouts = { navController.navigate(SettingsDestination.Layouts) },
                 onClickDictionaries = { navController.navigate(SettingsDestination.Dictionaries) },
                 onClickBack = ::goBack,
+                onClickLegal = { navController.navigate(SettingsDestination.Legal) },
+                onClickRgb = { navController.navigate(SettingsDestination.Rgb) },
+            )
+        }
+        composable(SettingsDestination.Legal) {
+            dev.souchastnik.x.settings.LegalSettingsScreen(onClickBack = ::goBack)
+        }
+        composable(SettingsDestination.Rgb) {
+            dev.souchastnik.x.settings.RgbSettingsScreen(
+                onClickBack = ::goBack,
+                onClickColors = { navController.navigate(SettingsDestination.Appearance) },
             )
         }
         composable(SettingsDestination.About) {
@@ -164,6 +175,8 @@ object SettingsDestination {
     const val Subtype = "subtype/"
     const val Layouts = "layouts"
     const val Dictionaries = "dictionaries"
+    const val Legal = "souchastnik_legal"
+    const val Rgb = "souchastnik_rgb"
     val navTarget = MutableStateFlow(Settings)
 
     private val navScope = CoroutineScope(Dispatchers.Default)

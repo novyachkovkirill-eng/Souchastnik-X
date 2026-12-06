@@ -65,7 +65,13 @@ private constructor(val themeId: Int, @JvmField val mStyleId: Int) {
         const val THEME_PINK = "pink"
         const val THEME_SAND = "sand"
         const val THEME_VIOLETTE = "violette"
+        // Souchastnik X: RGB-темы (чёрный игровой фон, неоновый акцент)
+        const val THEME_CYBER_CYAN = "cyber_cyan"
+        const val THEME_NEON_PINK = "neon_pink"
+        const val THEME_ULTRAVIOLET = "ultraviolet"
+        const val THEME_RAINBOW = "rainbow"
         fun getAvailableDefaultColors(prefs: SharedPreferences, isNight: Boolean) = listOfNotNull(
+            THEME_CYBER_CYAN, THEME_NEON_PINK, THEME_ULTRAVIOLET, THEME_RAINBOW,
             if (!isNight) THEME_LIGHT else null, THEME_DARK,
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) THEME_DYNAMIC else null,
             if (prefs.getString(Settings.PREF_THEME_STYLE, Defaults.PREF_THEME_STYLE) == STYLE_HOLO) THEME_HOLO_WHITE else null,
@@ -144,6 +150,20 @@ private constructor(val themeId: Int, @JvmField val mStyleId: Int) {
             return getThemeColors(themeName!!, themeStyle!!, context, prefs, isNight)
         }
 
+        /** Чёрный фон, почти чёрные клавиши с неоновым акцентом и белыми жирными буквами. */
+        private fun neonColors(themeStyle: String, hasBorders: Boolean, neon: String, backgroundImage: android.graphics.drawable.Drawable?) = DefaultColors(
+            themeStyle,
+            hasBorders,
+            neon.toColorInt(),            // accent: подсветка, жест, выделение
+            "#000000".toColorInt(),       // фон
+            "#0C0C14".toColorInt(),       // клавиши
+            "#16161F".toColorInt(),       // функциональные клавиши
+            "#0C0C14".toColorInt(),       // пробел
+            Color.WHITE,                  // буквы
+            neon.toColorInt(),            // подсказки на клавишах
+            keyboardBackground = backgroundImage
+        )
+
         private fun getThemeColors(themeName: String, themeStyle: String, context: Context, prefs: SharedPreferences, isNight: Boolean): Colors {
             val hasBorders = prefs.getBoolean(Settings.PREF_THEME_KEY_BORDERS, Defaults.PREF_THEME_KEY_BORDERS)
             val backgroundImage = Settings.readUserBackgroundImage(context, isNight)
@@ -152,6 +172,10 @@ private constructor(val themeId: Int, @JvmField val mStyleId: Int) {
                     if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) DynamicColors(context, themeStyle, hasBorders, backgroundImage)
                     else getThemeColors(THEME_LIGHT, themeStyle, context, prefs, isNight)
                 }
+                THEME_CYBER_CYAN -> neonColors(themeStyle, hasBorders, "#00F0FF", backgroundImage)
+                THEME_NEON_PINK -> neonColors(themeStyle, hasBorders, "#FF2D95", backgroundImage)
+                THEME_ULTRAVIOLET -> neonColors(themeStyle, hasBorders, "#9D4DFF", backgroundImage)
+                THEME_RAINBOW -> neonColors(themeStyle, hasBorders, "#FF3B30", backgroundImage)
                 THEME_LIGHT -> DefaultColors(
                     themeStyle,
                     hasBorders,

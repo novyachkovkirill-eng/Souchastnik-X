@@ -43,6 +43,8 @@ fun MainSettingsScreen(
     onClickLayouts: () -> Unit,
     onClickDictionaries: () -> Unit,
     onClickBack: () -> Unit,
+    onClickLegal: () -> Unit = {},
+    onClickRgb: () -> Unit = {},
 ) {
     SearchSettingsScreen(
         onClickBack = onClickBack,
@@ -54,6 +56,19 @@ fun MainSettingsScreen(
             Column(
                 Modifier.verticalScroll(rememberScrollState()).then(Modifier.padding(innerPadding))
             ) {
+                // Souchastnik X
+                Preference(
+                    name = "Юридический анализ",
+                    description = "Статьи УК РФ и КоАП РФ, локальная модель ИИ",
+                    onClick = onClickLegal,
+                    icon = R.drawable.ic_settings_correction
+                ) { NextScreenIcon() }
+                Preference(
+                    name = "RGB-оформление",
+                    description = "Неоновые рамки, эффекты, звуки клавиш",
+                    onClick = onClickRgb,
+                    icon = R.drawable.ic_settings_appearance
+                ) { NextScreenIcon() }
                 Preference(
                     name = stringResource(R.string.language_and_layouts_title),
                     description = enabledSubtypes.joinToString(", ") { it.displayName() },

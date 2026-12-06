@@ -225,7 +225,10 @@ class KeyboardSwitcher private constructor() {
         }
         val stripContainer = inputView.stripContainer
         val stripHeight = if (stripContainer.isShown) stripContainer.height else 0
-        var visibleTopY = inputHeight - (if (visibleKeyboardView.isShown) visibleKeyboardView.height else 0) - stripHeight
+        // Souchastnik X: строка юр. анализа над панелью подсказок тоже входит в видимую область
+        val legalStrip = inputView.root.findViewById<View>(R.id.legal_strip)
+        val legalHeight = if (legalStrip != null && legalStrip.isShown) legalStrip.height else 0
+        var visibleTopY = inputHeight - (if (visibleKeyboardView.isShown) visibleKeyboardView.height else 0) - stripHeight - legalHeight
         if (Settings.getValues().mIsFloatingKeyboard)
             visibleTopY = themeContext.resources.displayMetrics.heightPixels
 

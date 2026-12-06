@@ -75,7 +75,8 @@ object KeyboardTypeface {
         return if (emojiTypeface != null && text != null && isEmoji(text)) {
             emojiTypeface
         } else {
-            customTypeface() ?: defaultTypeface
+            // Souchastnik X: жирные буквы на клавишах (настройка «Жирные символы»)
+            dev.souchastnik.x.rgb.RgbEffects.bolden(customTypeface() ?: defaultTypeface)
         }
     }
 
